@@ -1,0 +1,154 @@
+{
+  "sim_cards": [
+    {
+      "id": 1,
+      "phone_number": "+36301234567",
+      "owner_name": "Kovács János",
+      "id_card_number": "123456AB",
+      "status": "verified",
+      "last_validation_date": "2024-01-15",
+      "expiry_date": "2025-01-15",
+      "provider": "Telekom"
+    },
+    {
+      "id": 2,
+      "phone_number": "+36209876543",
+      "owner_name": "Nagy Piroska",
+      "id_card_number": "876543CD",
+      "status": "expired",
+      "last_validation_date": "2022-11-20",
+      "expiry_date": "2023-11-20",
+      "provider": "Yettel"
+    },
+    {
+      "id": 3,
+      "phone_number": "+36705550011",
+      "owner_name": "Szabó Balázs",
+      "id_card_number": "112233EF",
+      "status": "pending",
+      "last_validation_date": "2023-05-10",
+      "expiry_date": "2024-05-10",
+      "provider": "One"
+    },
+    {
+      "id": 4,
+      "phone_number": "+36304448899",
+      "owner_name": "Tóth Eszter",
+      "id_card_number": "445566GH",
+      "status": "verified",
+      "last_validation_date": "2024-02-01",
+      "expiry_date": "2025-02-01",
+      "provider": "Telekom"
+    },
+    {
+      "id": 5,
+      "phone_number": "+36201112233",
+      "owner_name": "Kiss Gergő",
+      "id_card_number": "998877IJ",
+      "status": "action_required",
+      "last_validation_date": "2023-08-12",
+      "expiry_date": "2024-08-12",
+      "provider": "Yettel"
+    },
+    {
+      "id": 6,
+      "phone_number": "+36702223344",
+      "owner_name": "Horváth Melinda",
+      "id_card_number": "554433KL",
+      "status": "verified",
+      "last_validation_date": "2024-03-10",
+      "expiry_date": "2025-03-10",
+      "provider": "One"
+    },
+    {
+      "id": 7,
+      "phone_number": "+36306667788",
+      "owner_name": "Varga Tamás",
+      "id_card_number": "223344MN",
+      "status": "pending",
+      "last_validation_date": "2023-09-25",
+      "expiry_date": "2024-09-25",
+      "provider": "Telekom"
+    },
+    {
+      "id": 8,
+      "phone_number": "+36205554433",
+      "owner_name": "Molnár Anikó",
+      "id_card_number": "776655OP",
+      "status": "expired",
+      "last_validation_date": "2021-05-12",
+      "expiry_date": "2022-05-12",
+      "provider": "Yettel"
+    },
+    {
+      "id": 9,
+      "phone_number": "+36701119900",
+      "owner_name": "Farkas Péter",
+      "id_card_number": "119922QR",
+      "status": "verified",
+      "last_validation_date": "2024-04-05",
+      "expiry_date": "2025-04-05",
+      "provider": "One"
+    },
+    {
+      "id": 10,
+      "phone_number": "+36307778811",
+      "owner_name": "Rácz Zsófia",
+      "id_card_number": "334455ST",
+      "status": "action_required",
+      "last_validation_date": "2023-12-01",
+      "expiry_date": "2024-12-01",
+      "provider": "Telekom"
+    },
+    {
+      "id": 11,
+      "phone_number": "+36202220099",
+      "owner_name": "Németh László",
+      "id_card_number": "667788UV",
+      "status": "verified",
+      "last_validation_date": "2024-01-20",
+      "expiry_date": "2025-01-20",
+      "provider": "Yettel"
+    },
+    {
+      "id": 12,
+      "phone_number": "+36708887766",
+      "owner_name": "Gál Dóra",
+      "id_card_number": "990011WX",
+      "status": "pending",
+      "last_validation_date": "2023-11-15",
+      "expiry_date": "2024-11-15",
+      "provider": "One"
+    },
+    {
+      "id": 13,
+      "phone_number": "+36303332211",
+      "owner_name": "Simon Attila",
+      "id_card_number": "221100YZ",
+      "status": "verified",
+      "last_validation_date": "2024-02-18",
+      "expiry_date": "2025-02-18",
+      "provider": "Telekom"
+    },
+    {
+      "id": 14,
+      "phone_number": "+36204445566",
+      "owner_name": "Papp Krisztina",
+      "id_card_number": "556677AA",
+      "status": "expired",
+      "last_validation_date": "2023-01-10",
+      "expiry_date": "2024-01-10",
+      "provider": "Yettel"
+    },
+    {
+      "id": 15,
+      "phone_number": "+36709998877",
+      "owner_name": "Kelemen Örs",
+      "id_card_number": "887766BB",
+      "status": "verified",
+      "last_validation_date": "2024-04-12",
+      "expiry_date": "2025-04-12",
+      "provider": "One"
+    }
+  ]
+}
